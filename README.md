@@ -1,5 +1,19 @@
 ﻿# TrafficFlow_Intersections
 
+[한국어](#korean) · [English](#english)
+
+<a id="korean"></a>
+## 프로젝트 소개
+
+교차로 교통 흐름을 분석하는 R 스크립트 모음입니다. DSRC/RSE 데이터를 정제·결합해 교통량, 속도, 통행시간과 링크 단위 지표를 산출하고 시각화합니다.
+
+<a id="english"></a>
+## Project Overview
+
+A collection of R scripts for intersection traffic-flow analysis. It cleans and merges DSRC/RSE data to compute and visualize traffic volume, speed, travel time, and link-level indicators.
+
+---
+
 ## 프로젝트 분류 / Project Folder Summary
 
 | 분류 (Korean) | Category | 폴더 / Group | 한 줄 설명 / One-line Description |
